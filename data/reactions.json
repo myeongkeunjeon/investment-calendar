@@ -1,34 +1,4 @@
 {
-  "earnings-ADI-2026-08-19@investment-calendar": {
-    "pct": -1.7,
-    "from": "2026-08-18",
-    "to": "2026-08-20"
-  },
-  "earnings-TJX-2026-08-19@investment-calendar": {
-    "pct": -6.7,
-    "from": "2026-08-18",
-    "to": "2026-08-20"
-  },
-  "earnings-LOW-2026-08-19@investment-calendar": {
-    "pct": 0.8,
-    "from": "2026-08-18",
-    "to": "2026-08-20"
-  },
-  "earnings-TGT-2026-08-19@investment-calendar": {
-    "pct": 3.8,
-    "from": "2026-08-18",
-    "to": "2026-08-20"
-  },
-  "earnings-EL-2026-08-19@investment-calendar": {
-    "pct": 14.1,
-    "from": "2026-08-18",
-    "to": "2026-08-20"
-  },
-  "earnings-NDSN-2026-08-19@investment-calendar": {
-    "pct": 10.0,
-    "from": "2026-08-18",
-    "to": "2026-08-20"
-  },
   "earnings-WMT-2026-08-20@investment-calendar": {
     "pct": -9.3,
     "from": "2026-08-19",
