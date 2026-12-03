@@ -2404,11 +2404,6 @@
     "from": "2026-11-09",
     "to": "2026-11-10"
   },
-  "earnings-TECH-2026-11-06@investment-calendar": {
-    "pct": 0.2,
-    "from": "2026-11-05",
-    "to": "2026-11-09"
-  },
   "earnings-CSCO-2026-11-12@investment-calendar": {
     "pct": -6.2,
     "from": "2026-11-12",
@@ -2563,5 +2558,25 @@
     "pct": 6.6,
     "from": "2026-11-24",
     "to": "2026-11-27"
+  },
+  "earnings-MRVL-2026-12-01@investment-calendar": {
+    "pct": 0.2,
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+  },
+  "earnings-OKTA-2026-12-01@investment-calendar": {
+    "pct": 2.0,
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+  },
+  "earnings-NTAP-2026-12-01@investment-calendar": {
+    "pct": -6.8,
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+  },
+  "earnings-CPRT-2026-12-01@investment-calendar": {
+    "pct": -5.4,
+    "from": "2026-11-30",
+    "to": "2026-12-01"
   }
 }
