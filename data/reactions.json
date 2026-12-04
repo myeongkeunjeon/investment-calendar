@@ -1,9 +1,4 @@
 {
-  "earnings-INTU-2026-08-25@investment-calendar": {
-    "pct": -6.5,
-    "from": "2026-08-24",
-    "to": "2026-08-26"
-  },
   "earnings-NVDA-2026-08-26@investment-calendar": {
     "pct": 7.0,
     "from": "2026-08-25",
@@ -2578,5 +2573,10 @@
     "pct": -5.4,
     "from": "2026-11-30",
     "to": "2026-12-01"
+  },
+  "earnings-CRM-2026-12-02@investment-calendar": {
+    "pct": -4.9,
+    "from": "2026-12-02",
+    "to": "2026-12-03"
   }
 }
