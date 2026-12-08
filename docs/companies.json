@@ -312,6 +312,14 @@
     "top100": true
   },
   {
+    "symbol": "SN",
+    "name": "SharkNinja",
+    "sector": "경기소비재",
+    "theme": "",
+    "ko": "",
+    "top100": false
+  },
+  {
     "symbol": "TJX",
     "name": "TJX Companies",
     "sector": "경기소비재",
@@ -874,6 +882,14 @@
   {
     "symbol": "RJF",
     "name": "Raymond James Financial",
+    "sector": "금융",
+    "theme": "",
+    "ko": "",
+    "top100": false
+  },
+  {
+    "symbol": "RKT",
+    "name": "Rocket Companies",
     "sector": "금융",
     "theme": "",
     "ko": "",
@@ -2258,14 +2274,6 @@
   {
     "symbol": "AEP",
     "name": "American Electric Power",
-    "sector": "유틸리티",
-    "theme": "",
-    "ko": "",
-    "top100": false
-  },
-  {
-    "symbol": "AES",
-    "name": "AES Corporation",
     "sector": "유틸리티",
     "theme": "",
     "ko": "",
@@ -3930,14 +3938,6 @@
   {
     "symbol": "SYK",
     "name": "Stryker Corporation",
-    "sector": "헬스케어",
-    "theme": "",
-    "ko": "",
-    "top100": false
-  },
-  {
-    "symbol": "TECH",
-    "name": "Bio-Techne",
     "sector": "헬스케어",
     "theme": "",
     "ko": "",

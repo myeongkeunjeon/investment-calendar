@@ -35,11 +35,6 @@
     "sector": "Information Technology"
   },
   {
-    "symbol": "AES",
-    "name": "AES Corporation",
-    "sector": "Utilities"
-  },
-  {
     "symbol": "AFL",
     "name": "Aflac",
     "sector": "Financials"
@@ -308,11 +303,6 @@
     "symbol": "BBY",
     "name": "Best Buy",
     "sector": "Consumer Discretionary"
-  },
-  {
-    "symbol": "TECH",
-    "name": "Bio-Techne",
-    "sector": "Health Care"
   },
   {
     "symbol": "BIIB",
@@ -1970,6 +1960,11 @@
     "sector": "Financials"
   },
   {
+    "symbol": "RKT",
+    "name": "Rocket Companies",
+    "sector": "Financials"
+  },
+  {
     "symbol": "ROK",
     "name": "Rockwell Automation",
     "sector": "Industrials"
@@ -2038,6 +2033,11 @@
     "symbol": "NOW",
     "name": "ServiceNow",
     "sector": "Information Technology"
+  },
+  {
+    "symbol": "SN",
+    "name": "SharkNinja",
+    "sector": "Consumer Discretionary"
   },
   {
     "symbol": "SHW",
