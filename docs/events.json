@@ -10928,8 +10928,8 @@
     "uid": "earnings-ADBE-2026-12-09@investment-calendar",
     "kind": "earnings",
     "us_date": "2026-12-09",
-    "title": "📊 ADBE 실적 (장 후·새벽) · 정보기술",
-    "description": "■ Adobe Inc. (ADBE) 실적 발표\n섹터: 정보기술 / 테마: 포토샵 등 창작 소프트웨어, 생성형 AI\n한국시간: 12월 10일(목) 오전 6:00~7:00 사이 (미국 장 마감 후 발표)\n미국 현지 날짜: 2026-12-09\n대상 분기: Nov/2026 마감 분기\n시장 예상 EPS(주당순이익): $5.11 (애널리스트 12명)\n작년 같은 분기 EPS: $4.55\n\n※ 나스닥은 '장 전/장 후'만 알려 줘요. 위 시간은 대부분의 회사가 발표하는 시간대이고, 정확한 시각은 회사 IR 공지를 확인하세요.\n※ 공개 정보를 자동으로 모은 것이며 투자 권유가 아닙니다.\n\n공식 공시(8-K, 실적 보도자료 포함 · 영어):\nhttps://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ADBE&type=8-K&dateb=&owner=include&count=10\nEnglish source (Nasdaq):\nhttps://www.nasdaq.com/market-activity/stocks/adbe/earnings",
+    "title": "✅ ADBE 실적 결과 · 예상 하회 -11.0% · 정보기술",
+    "description": "■ Adobe Inc. (ADBE) 실적 발표\n✅ 발표 결과: 실제 EPS $4.55 · 시장 예상 $5.11 → 예상 하회 -11.0%\n섹터: 정보기술 / 테마: 포토샵 등 창작 소프트웨어, 생성형 AI\n한국시간: 12월 10일(목) 오전 6:00~7:00 사이 (미국 장 마감 후 발표)\n미국 현지 날짜: 2026-12-09\n대상 분기: Nov/2026 마감 분기\n시장 예상 EPS(주당순이익): $5.11 (애널리스트 12명)\n\n※ 나스닥은 '장 전/장 후'만 알려 줘요. 위 시간은 대부분의 회사가 발표하는 시간대이고, 정확한 시각은 회사 IR 공지를 확인하세요.\n※ 공개 정보를 자동으로 모은 것이며 투자 권유가 아닙니다.\n\n공식 공시(8-K, 실적 보도자료 포함 · 영어):\nhttps://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ADBE&type=8-K&dateb=&owner=include&count=10\nEnglish source (Nasdaq):\nhttps://www.nasdaq.com/market-activity/stocks/adbe/earnings",
     "url": "https://www.nasdaq.com/market-activity/stocks/adbe/earnings",
     "start_utc": null,
     "minutes": 30,
@@ -10940,15 +10940,15 @@
     "note": "",
     "short": "",
     "reaction": "",
-    "actual_eps": "",
-    "surprise": ""
+    "actual_eps": "$4.55",
+    "surprise": "-11.0"
   },
   {
     "uid": "earnings-AVGO-2026-12-09@investment-calendar",
     "kind": "earnings",
     "us_date": "2026-12-09",
-    "title": "📊 AVGO 실적 (장 후·새벽) · 정보기술",
-    "description": "■ Broadcom (AVGO) 실적 발표\n섹터: 정보기술 / 테마: AI 맞춤형 반도체·네트워크 칩, 소프트웨어\n한국시간: 12월 10일(목) 오전 6:00~7:00 사이 (미국 장 마감 후 발표)\n미국 현지 날짜: 2026-12-09\n대상 분기: Oct/2026 마감 분기\n시장 예상 EPS(주당순이익): $3.45 (애널리스트 11명)\n작년 같은 분기 EPS: $1.61\n\n※ 나스닥은 '장 전/장 후'만 알려 줘요. 위 시간은 대부분의 회사가 발표하는 시간대이고, 정확한 시각은 회사 IR 공지를 확인하세요.\n※ 공개 정보를 자동으로 모은 것이며 투자 권유가 아닙니다.\n\n공식 공시(8-K, 실적 보도자료 포함 · 영어):\nhttps://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AVGO&type=8-K&dateb=&owner=include&count=10\nEnglish source (Nasdaq):\nhttps://www.nasdaq.com/market-activity/stocks/avgo/earnings",
+    "title": "✅ AVGO 실적 결과 · 예상 하회 -53.3% · 정보기술",
+    "description": "■ Broadcom (AVGO) 실적 발표\n✅ 발표 결과: 실제 EPS $1.61 · 시장 예상 $3.45 → 예상 하회 -53.3%\n섹터: 정보기술 / 테마: AI 맞춤형 반도체·네트워크 칩, 소프트웨어\n한국시간: 12월 10일(목) 오전 6:00~7:00 사이 (미국 장 마감 후 발표)\n미국 현지 날짜: 2026-12-09\n대상 분기: Oct/2026 마감 분기\n시장 예상 EPS(주당순이익): $3.45 (애널리스트 11명)\n\n※ 나스닥은 '장 전/장 후'만 알려 줘요. 위 시간은 대부분의 회사가 발표하는 시간대이고, 정확한 시각은 회사 IR 공지를 확인하세요.\n※ 공개 정보를 자동으로 모은 것이며 투자 권유가 아닙니다.\n\n공식 공시(8-K, 실적 보도자료 포함 · 영어):\nhttps://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AVGO&type=8-K&dateb=&owner=include&count=10\nEnglish source (Nasdaq):\nhttps://www.nasdaq.com/market-activity/stocks/avgo/earnings",
     "url": "https://www.nasdaq.com/market-activity/stocks/avgo/earnings",
     "start_utc": null,
     "minutes": 30,
@@ -10959,8 +10959,8 @@
     "note": "",
     "short": "",
     "reaction": "",
-    "actual_eps": "",
-    "surprise": ""
+    "actual_eps": "$1.61",
+    "surprise": "-53.3"
   },
   {
     "uid": "earnings-CIEN-2026-12-10@investment-calendar",
