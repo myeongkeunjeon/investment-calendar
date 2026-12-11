@@ -104,21 +104,6 @@
     "from": "2026-10-05",
     "to": "2026-10-07"
   },
-  "earnings-DELL-2026-09-01@investment-calendar": {
-    "pct": 7.9,
-    "from": "2026-08-31",
-    "to": "2026-09-02"
-  },
-  "earnings-PANW-2026-09-01@investment-calendar": {
-    "pct": -14.0,
-    "from": "2026-08-31",
-    "to": "2026-09-02"
-  },
-  "earnings-MDT-2026-09-01@investment-calendar": {
-    "pct": 1.7,
-    "from": "2026-08-31",
-    "to": "2026-09-02"
-  },
   "earnings-PEP-2026-10-08@investment-calendar": {
     "pct": 3.7,
     "from": "2026-10-07",
@@ -2543,5 +2528,15 @@
     "pct": 3.7,
     "from": "2026-12-08",
     "to": "2026-12-09"
+  },
+  "earnings-AVGO-2026-12-09@investment-calendar": {
+    "pct": 2.0,
+    "from": "2026-12-09",
+    "to": "2026-12-10"
+  },
+  "earnings-ADBE-2026-12-09@investment-calendar": {
+    "pct": -2.0,
+    "from": "2026-12-09",
+    "to": "2026-12-10"
   }
 }
