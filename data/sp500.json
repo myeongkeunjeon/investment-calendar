@@ -65,11 +65,6 @@
     "sector": "Materials"
   },
   {
-    "symbol": "ARE",
-    "name": "Alexandria Real Estate Equities",
-    "sector": "Real Estate"
-  },
-  {
     "symbol": "ALGN",
     "name": "Align Technology",
     "sector": "Health Care"
@@ -483,6 +478,11 @@
     "symbol": "CHTR",
     "name": "Charter Communications",
     "sector": "Communication Services"
+  },
+  {
+    "symbol": "LNG",
+    "name": "Cheniere Energy",
+    "sector": "Energy"
   },
   {
     "symbol": "CVX",
@@ -1600,11 +1600,6 @@
     "sector": "Financials"
   },
   {
-    "symbol": "MOS",
-    "name": "Mosaic Company (The)",
-    "sector": "Materials"
-  },
-  {
     "symbol": "MSI",
     "name": "Motorola Solutions",
     "sector": "Information Technology"
@@ -1968,6 +1963,11 @@
     "symbol": "ROK",
     "name": "Rockwell Automation",
     "sector": "Industrials"
+  },
+  {
+    "symbol": "ROIV",
+    "name": "Roivant Sciences",
+    "sector": "Health Care"
   },
   {
     "symbol": "ROL",

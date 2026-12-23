@@ -1008,14 +1008,6 @@
     "top100": true
   },
   {
-    "symbol": "ARE",
-    "name": "Alexandria Real Estate Equities",
-    "sector": "부동산",
-    "theme": "",
-    "ko": "",
-    "top100": false
-  },
-  {
     "symbol": "BXP",
     "name": "BXP, Inc.",
     "sector": "부동산",
@@ -2024,14 +2016,6 @@
     "top100": false
   },
   {
-    "symbol": "MOS",
-    "name": "Mosaic Company (The)",
-    "sector": "소재",
-    "theme": "",
-    "ko": "",
-    "top100": false
-  },
-  {
     "symbol": "NEM",
     "name": "Newmont",
     "sector": "소재",
@@ -2178,6 +2162,14 @@
   {
     "symbol": "KMI",
     "name": "Kinder Morgan",
+    "sector": "에너지",
+    "theme": "",
+    "ko": "",
+    "top100": false
+  },
+  {
+    "symbol": "LNG",
+    "name": "Cheniere Energy",
     "sector": "에너지",
     "theme": "",
     "ko": "",
@@ -3906,6 +3898,14 @@
   {
     "symbol": "RMD",
     "name": "ResMed",
+    "sector": "헬스케어",
+    "theme": "",
+    "ko": "",
+    "top100": false
+  },
+  {
+    "symbol": "ROIV",
+    "name": "Roivant Sciences",
     "sector": "헬스케어",
     "theme": "",
     "ko": "",
