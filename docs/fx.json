@@ -4,10 +4,6 @@
   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
   "rates": [
     [
-      "2026-10-26",
-      1325.28
-    ],
-    [
       "2026-10-27",
       1327.75
     ],
@@ -178,6 +174,10 @@
     [
       "2026-12-24",
       1334.75
+    ],
+    [
+      "2026-12-28",
+      1339.4
     ]
   ]
 }
