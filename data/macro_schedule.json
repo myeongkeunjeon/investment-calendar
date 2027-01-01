@@ -140,12 +140,26 @@
       "utc": "2027-01-15T13:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
     },
+    "macro-pce-2026-12-x-2027-01-28": {
+      "key": "pce",
+      "period": "2026-12",
+      "stage": "",
+      "utc": "2027-01-28T13:30:00+00:00",
+      "title_en": "Personal Income and Outlays, December 2026"
+    },
     "macro-retail-2027-01-x-2027-02-17": {
       "key": "retail",
       "period": "2027-01",
       "stage": "",
       "utc": "2027-02-17T13:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
+    },
+    "macro-pce-2027-01-x-2027-02-25": {
+      "key": "pce",
+      "period": "2027-01",
+      "stage": "",
+      "utc": "2027-02-25T13:30:00+00:00",
+      "title_en": "Personal Income and Outlays, January 2027"
     },
     "macro-retail-2027-02-x-2027-03-16": {
       "key": "retail",
@@ -154,12 +168,33 @@
       "utc": "2027-03-16T12:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
     },
+    "macro-pce-2027-02-x-2027-03-31": {
+      "key": "pce",
+      "period": "2027-02",
+      "stage": "",
+      "utc": "2027-03-31T12:30:00+00:00",
+      "title_en": "Personal Income and Outlays, February 2027"
+    },
     "macro-retail-2027-03-x-2027-04-16": {
       "key": "retail",
       "period": "2027-03",
       "stage": "",
       "utc": "2027-04-16T12:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
+    },
+    "macro-pce-2027-03-x-2027-04-29": {
+      "key": "pce",
+      "period": "2027-03",
+      "stage": "",
+      "utc": "2027-04-29T12:30:00+00:00",
+      "title_en": "Personal Income and Outlays, March 2027"
+    },
+    "macro-gdp-2027-Q1-속보치-2027-04-29": {
+      "key": "gdp",
+      "period": "2027-Q1",
+      "stage": "속보치",
+      "utc": "2027-04-29T12:30:00+00:00",
+      "title_en": "GDP (Advance Estimate), 1st Quarter 2027"
     },
     "macro-retail-2027-04-x-2027-05-14": {
       "key": "retail",
@@ -168,12 +203,40 @@
       "utc": "2027-05-14T12:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
     },
+    "macro-pce-2027-04-x-2027-05-27": {
+      "key": "pce",
+      "period": "2027-04",
+      "stage": "",
+      "utc": "2027-05-27T12:30:00+00:00",
+      "title_en": "Personal Income and Outlays, April 2027"
+    },
+    "macro-gdp-2027-Q1-잠정치-2027-05-27": {
+      "key": "gdp",
+      "period": "2027-Q1",
+      "stage": "잠정치",
+      "utc": "2027-05-27T12:30:00+00:00",
+      "title_en": "GDP (Second Estimate) and Corporate Profits, 1st Quarter 2027"
+    },
     "macro-retail-2027-05-x-2027-06-16": {
       "key": "retail",
       "period": "2027-05",
       "stage": "",
       "utc": "2027-06-16T12:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
+    },
+    "macro-pce-2027-05-x-2027-06-25": {
+      "key": "pce",
+      "period": "2027-05",
+      "stage": "",
+      "utc": "2027-06-25T12:30:00+00:00",
+      "title_en": "Personal Income and Outlays, May 2027"
+    },
+    "macro-gdp-2027-Q1-x-2027-06-25": {
+      "key": "gdp",
+      "period": "2027-Q1",
+      "stage": "",
+      "utc": "2027-06-25T12:30:00+00:00",
+      "title_en": "GDP, and State Personal Income, 1st Quarter 2027"
     },
     "macro-retail-2027-06-x-2027-07-16": {
       "key": "retail",
@@ -182,12 +245,40 @@
       "utc": "2027-07-16T12:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
     },
+    "macro-pce-2027-06-x-2027-07-29": {
+      "key": "pce",
+      "period": "2027-06",
+      "stage": "",
+      "utc": "2027-07-29T12:30:00+00:00",
+      "title_en": "Personal Income and Outlays, June 2027"
+    },
+    "macro-gdp-2027-Q2-속보치-2027-07-29": {
+      "key": "gdp",
+      "period": "2027-Q2",
+      "stage": "속보치",
+      "utc": "2027-07-29T12:30:00+00:00",
+      "title_en": "GDP (Advance Estimate), 2nd Quarter 2027"
+    },
     "macro-retail-2027-07-x-2027-08-16": {
       "key": "retail",
       "period": "2027-07",
       "stage": "",
       "utc": "2027-08-16T12:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
+    },
+    "macro-pce-2027-07-x-2027-08-25": {
+      "key": "pce",
+      "period": "2027-07",
+      "stage": "",
+      "utc": "2027-08-25T12:30:00+00:00",
+      "title_en": "Personal Income and Outlays, July 2027"
+    },
+    "macro-gdp-2027-Q2-잠정치-2027-08-25": {
+      "key": "gdp",
+      "period": "2027-Q2",
+      "stage": "잠정치",
+      "utc": "2027-08-25T12:30:00+00:00",
+      "title_en": "GDP (Second Estimate) and Corporate Profits, 2nd Quarter 2027"
     },
     "macro-retail-2027-08-x-2027-09-16": {
       "key": "retail",
@@ -196,12 +287,40 @@
       "utc": "2027-09-16T12:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
     },
+    "macro-pce-2027-08-x-2027-09-30": {
+      "key": "pce",
+      "period": "2027-08",
+      "stage": "",
+      "utc": "2027-09-30T12:30:00+00:00",
+      "title_en": "Personal Income and Outlays, August 2027"
+    },
+    "macro-gdp-2027-Q2-x-2027-09-30": {
+      "key": "gdp",
+      "period": "2027-Q2",
+      "stage": "",
+      "utc": "2027-09-30T12:30:00+00:00",
+      "title_en": "GDP, and State Personal Income, 2nd Quarter 2027"
+    },
     "macro-retail-2027-09-x-2027-10-15": {
       "key": "retail",
       "period": "2027-09",
       "stage": "",
       "utc": "2027-10-15T12:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
+    },
+    "macro-pce-2027-09-x-2027-10-28": {
+      "key": "pce",
+      "period": "2027-09",
+      "stage": "",
+      "utc": "2027-10-28T12:30:00+00:00",
+      "title_en": "Personal Income and Outlays, September 2027"
+    },
+    "macro-gdp-2027-Q3-속보치-2027-10-28": {
+      "key": "gdp",
+      "period": "2027-Q3",
+      "stage": "속보치",
+      "utc": "2027-10-28T12:30:00+00:00",
+      "title_en": "GDP (Advance Estimate), 3rd Quarter 2027"
     },
     "macro-retail-2027-10-x-2027-11-16": {
       "key": "retail",
@@ -210,12 +329,40 @@
       "utc": "2027-11-16T13:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
     },
+    "macro-pce-2027-10-x-2027-11-24": {
+      "key": "pce",
+      "period": "2027-10",
+      "stage": "",
+      "utc": "2027-11-24T13:30:00+00:00",
+      "title_en": "Personal Income and Outlays, October 2027"
+    },
+    "macro-gdp-2027-Q3-잠정치-2027-11-24": {
+      "key": "gdp",
+      "period": "2027-Q3",
+      "stage": "잠정치",
+      "utc": "2027-11-24T13:30:00+00:00",
+      "title_en": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2027"
+    },
     "macro-retail-2027-11-x-2027-12-15": {
       "key": "retail",
       "period": "2027-11",
       "stage": "",
       "utc": "2027-12-15T13:30:00+00:00",
       "title_en": "Advance Monthly Sales for Retail and Food Services"
+    },
+    "macro-pce-2027-11-x-2027-12-22": {
+      "key": "pce",
+      "period": "2027-11",
+      "stage": "",
+      "utc": "2027-12-22T13:30:00+00:00",
+      "title_en": "Personal Income and Outlays, November 2027"
+    },
+    "macro-gdp-2027-Q3-x-2027-12-22": {
+      "key": "gdp",
+      "period": "2027-Q3",
+      "stage": "",
+      "utc": "2027-12-22T13:30:00+00:00",
+      "title_en": "GDP, and State Personal Income, 3rd Quarter 2027"
     }
   }
 }
